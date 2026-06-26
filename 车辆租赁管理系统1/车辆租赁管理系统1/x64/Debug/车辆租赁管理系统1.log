@@ -1,0 +1,19 @@
+﻿  vehicle.c
+E:\biancheng\C(2,9): warning C4005: “_CRT_SECURE_NO_WARNINGS”: 宏重定义
+  (编译源文件“../../C#/车辆租赁管理系统1/vehicle.c”)
+      E:\biancheng\C(1,9):
+      参见“_CRT_SECURE_NO_WARNINGS”的前一个定义
+  
+E:\biancheng\C(10,3): warning C4098: “LoadVehicle”:“void”函数返回值
+E:\biancheng\C(31,3): warning C4098: “Savevehicle”:“void”函数返回值
+E:\biancheng\C(50,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(67,12): warning C4013: “strcmp”未定义；假设外部返回 int
+E:\biancheng\C(84,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(96,27): warning C4028: 形参 1 与声明不同
+E:\biancheng\C(102,10): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(116,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(126,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(144,8): warning C4477: “scanf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(154,9): warning C4477: “printf”: 格式字符串“%4s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+E:\biancheng\C(188,10): warning C4477: “printf”: 格式字符串“%s”需要类型“char *”的参数，但可变参数 1 拥有了类型“int *”
+  车辆租赁管理系统1.vcxproj -> E:\biancheng\C#\车辆租赁管理系统1\x64\Debug\车辆租赁管理系统1.exe
